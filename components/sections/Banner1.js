@@ -507,11 +507,11 @@ export default function Banner1() {
               </div>
             </a>
 
-            <a href="tel:+18552478482" className="contact-option">
+            <a href="tel:+15122733433" className="contact-option">
               <i className="fa fa-phone" />
               <div>
                 <strong>Call Us</strong>
-                <span>+1-346-228-4848</span>
+                <span>+1 512-273-3433</span>
               </div>
             </a>
 
@@ -523,7 +523,7 @@ export default function Banner1() {
               </div>
             </a>
 
-            <a href="sms:+18552478482" className="contact-option">
+            <a href="sms:+15122733433" className="contact-option">
               <i className="fa fa-comment" />
               <div>
                 <strong>Text Message</strong>

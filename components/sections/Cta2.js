@@ -25,7 +25,7 @@ export default function Cta2() {
                             </div>
                             <div className="content">
                                 <h6 className="tite">Need Help?</h6>
-                                <div className="title_20"><Link href="tel:+000(123)45688">+000(123)456 88</Link></div>
+                                <div className="title_20"><Link href="tel:+15122733433">+1 512-273-3433</Link></div>
                             </div>
                         </div>
                     </div>

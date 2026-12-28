@@ -442,7 +442,7 @@ export default function Contact() {
 
         <label htmlFor="sms_consent" className="sms-consent-text">
             I agree to receive marketing text messages from Speedy Credentialing at{" "}
-            <a href="tel:+18552478482">+1-346-228-4848</a>. Consent is not a
+            <a href="tel:+15122733433">+1 512-273-3433</a>. Consent is not a
             condition of purchase. Message and data rates may apply. Message
             frequency varies. Reply STOP to unsubscribe and HELP for help.{" "}
             <a href="/privacy">Privacy Policy</a> |{" "}
@@ -620,10 +620,10 @@ export default function Contact() {
                                     </div>
                                     <h6 className="title_no_a_24 mb-3">Call Us</h6>
                                     <Link
-                                        href="tel:+18552478482"
+                                        href="tel:+15122733433"
                                         className="text_primary hover_underline"
                                     >
-                                        +1-346-228-4848
+                                        +1 512-273-3433
                                     </Link>
                                 </div>
                             </div>
