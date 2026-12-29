@@ -74,14 +74,6 @@ export default function Contact() {
             return;
         }
 
-        if (
-            formData.preferred_communication === "Text Message" &&
-            !formData.sms_consent
-        ) {
-            alert("Please agree to receive text messages before submitting.");
-            return;
-        }
-
         setLoading(true);
 
         try {
@@ -320,10 +312,9 @@ export default function Contact() {
                                                             <input
                                                                 type="tel"
                                                                 name="phone"
-                                                                placeholder="Phone *"
+                                                                placeholder="Phone"
                                                                 value={formData.phone}
                                                                 onChange={handleChange}
-                                                                required
                                                             />
                                                             <div className="help-block with-errors" />
                                                         </div>
@@ -436,15 +427,16 @@ export default function Contact() {
             name="sms_consent"
             checked={formData.sms_consent}
             onChange={handleChange}
-            required={formData.preferred_communication === "Text Message"}
             className="sms-consent-checkbox"
         />
 
         <label htmlFor="sms_consent" className="sms-consent-text">
-            I agree to receive marketing text messages from Speedy Credentialing at{" "}
-            <a href="tel:+15122733433">+1 512-273-3433</a>. Consent is not a
-            condition of purchase. Message and data rates may apply. Message
-            frequency varies. Reply STOP to unsubscribe and HELP for help.{" "}
+            You agree to receive information messages (appointment reminders,
+            account notifications, etc.) from FOUR RAYS LLC. Message frequency
+            varies. Message and data rates may apply. For help, reply HELP or
+            email us at{" "}
+            <a href="mailto:info@fourraysrcm.com">info@fourraysrcm.com</a>. You
+            can opt out at any time by replying STOP.{" "}
             <a href="/privacy">Privacy Policy</a> |{" "}
             <a href="/terms">Terms & Conditions</a>
         </label>
