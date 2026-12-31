@@ -431,12 +431,12 @@ export default function Contact() {
         />
 
         <label htmlFor="sms_consent" className="sms-consent-text">
-            You agree to receive information messages (appointment reminders,
-            account notifications, etc.) from FOUR RAYS LLC. Message frequency
-            varies. Message and data rates may apply. For help, reply HELP or
-            email us at{" "}
-            <a href="mailto:info@fourraysrcm.com">info@fourraysrcm.com</a>. You
-            can opt out at any time by replying STOP.{" "}
+            I agree to receive marketing SMS messages from FOUR RAYS LLC.
+            Message frequency varies. Message and data rates may apply. For
+            help, reply HELP or email us at{" "}
+            <a href="mailto:info@fourraysrcm.com">info@fourraysrcm.com</a>. Or
+            you can unsubscribe at any time by replying STOP. By submitting this
+            form, you agree to our{" "}
             <a href="/privacy">Privacy Policy</a> |{" "}
             <a href="/terms">Terms & Conditions</a>
         </label>
